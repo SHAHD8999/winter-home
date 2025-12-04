@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winter ❄ 샤흐드</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(#8ab8ff, #e3f2ff);
+            color: #fff;
+            text-align: center;
+        }
+
+        /* صورة الخلفية (الطريق الثلجي) */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://i.imgur.com/0pJgVQQ.jpeg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.35;
+            z-index: -1;
+        }
+
+        .snow {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("https://i.imgur.com/0o9wO4M.png");
+            pointer-events: none;
+            animation: snowfall 12s linear infinite;
+        }
+
+        @keyframes snowfall {
+            from { background-position: 0 -100%; }
+            to { background-position: 0 100%; }
+        }
+
+        .container {
+            margin-top: 90px;
+        }
+
+        .profile {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            border: 3px solid #fff;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .links a {
+            display: block;
+            margin: 12px auto;
+            width: 210px;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.25);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .links a:hover {
+            background: rgba(255, 255, 255, 0.5);
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="snow"></div>
+
+    <div class="container">
+
+        <!-- صورة البروفايل -->
+        <img class="profile" src="https://i.imgur.com/0pJgVQQ.jpeg" alt="profile">
+
+        <h1>샤흐드 ❄️</h1>
+        <p>Welcome to my winter page</p>
+
+        <div class="links">
+            <a href="#">حسابي الأول</a>
+            <a href="#">حسابي الثاني</a>
+            <a href="#">مولتي الخاص</a>
+        </div>
+    </div>
+
+</body>
+</html>
